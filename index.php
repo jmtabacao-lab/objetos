@@ -1,5 +1,9 @@
 <?php
-$titulo = "POO - Essencial"
+$titulo = "POO - Essencial";
+
+class Pessoa {
+
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -10,6 +14,12 @@ $titulo = "POO - Essencial"
 </head>
 <body>
   <h1><?php echo $titulo; ?></h1>  
-  
+<div>
+    <?php
+    $RowanA = new Pessoa();
+    var_dump($RowanA);
+
+    ?>
+</div>
 </body>
 </html>
