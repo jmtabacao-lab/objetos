@@ -2,7 +2,11 @@
 $titulo = "POO - Essencial";
 
 class Pessoa {
+public string $name= "Rowan";
 
+private int $idade= 71;
+
+public string $corCabelo= "";
 }
 ?>
 <!DOCTYPE html>
@@ -16,9 +20,13 @@ class Pessoa {
   <h1><?php echo $titulo; ?></h1>  
 <div>
     <?php
-    $RowanA = new Pessoa();
-    var_dump($RowanA);
-
+    $pessoa1 = new Pessoa();
+    var_dump($pessoa1);
+echo "<br>";
+$pessoa1->nome = "Arnold";
+$pessoa1->idade = 79;
+var_dump(value: $pessoa1);
+$pessoa1->corCabelo = "Cinzento";
     ?>
 </div>
 </body>
